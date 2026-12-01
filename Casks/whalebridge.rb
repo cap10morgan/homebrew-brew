@@ -1,6 +1,6 @@
 cask "whalebridge" do
-  version "0.7.0"
-  sha256 "8ba721c06f77943644589cd5aae919c730be8742f51ff5367c7d560e14d67efb"
+  version "0.8.0"
+  sha256 "edbbaaac2fa1283a266da820d4e71a3e726c50f1f3a59fbedc16d45a5d3d6ffd"
 
   url "https://github.com/cap10morgan/whalebridge/releases/download/v#{version}/Whalebridge-#{version}.zip"
   name "Whalebridge"
